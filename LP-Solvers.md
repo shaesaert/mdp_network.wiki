@@ -3,6 +3,10 @@ this includes
 
 
 Works with Gurobi and MOSEK:
+1. occupation_lp_new
+Also a robust solver for the reachability problem with errors in transitions and deltas. 
+For non-determinisim this solver gives the same results as solve_robust, due to dummy variables that need to be reused both are still *wrong?*. 
+
 
 1. solve_delta
 Solve reachability with delta error in transition probabilities
