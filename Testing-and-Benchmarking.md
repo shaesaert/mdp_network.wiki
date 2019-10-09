@@ -43,9 +43,25 @@ Connection:
 *test_MDP1* tests the implementation of solve_pure_occ 
 
 ## Big problem used for testing / benchmarking
+The MDP Robot model:
 
 
-test_demo
-test_demo_scaling
+     10|----------------|
+       |                |
+       |                |
+       |       robot    |
+       |                |
+    -10|----------------|10
+      -10
+
+
+test_demo Robot model
+  test gridding of size 1.6 * [[0.69294], [0.721]]
+  for different values of delta
+
+test_demo_scaling:
+  tests solve_ltl
+  test gridding of size [1.8,1.7,1.6,1.5,1.4] x grid size [[0.69294], [0.721]]
+
+
 test_basic
-test_occupationv3
