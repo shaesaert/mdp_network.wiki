@@ -2,6 +2,7 @@ We currently have several different solvers for computing occupation metrics and
 this includes
 
 
+Works with Gurobi and MOSEK:
 
 1. solve_delta
 Solve reachability with delta error in transition probabilities
@@ -16,8 +17,8 @@ Implemented with sparse tensor dots that can take quite a bit of time.
 Epsilon error is implicitly defined via the non-determine in the labels of the stochastic systems. This nondeterminism is dealt with .....?
 **TODO** target q needs to be the last one
 
-Works with Gurobi and MOSEK
 
+Works with Gurobi:
 
 
 5. solve_ltl:
@@ -26,8 +27,9 @@ Solves reachability over MDPS with DFAs that have a delta error.
 
 
 
+Works with Obsolete:
 
-1. solve_exact - obsolete, can be replaced by solve delta
+1. solve_exact - obsolete, can be replaced by solve_delta
    author: Petter Nilsson, 
 
 4. solve_pure_occ
