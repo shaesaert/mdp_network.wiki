@@ -1,5 +1,7 @@
+
 The Linear Programing solvers can be found in
 
+## Small problem used for testing
 MDP 1:
 with states (0,..,3) and no actions.
 
@@ -39,6 +41,8 @@ Connection:
 
 
 *test_MDP1* tests the implementation of solve_pure_occ 
+
+## Big problem used for testing / benchmarking
 
 
 test_demo
